@@ -1,5 +1,5 @@
 print('---------------------------------------------------------------------')
-print("----------- Welcome  to Pattern Generate  And Number Anlyzer ( Meet . Pr ---------")
+print("----------- Welcome  to Pattern Generate  And Number Anlyzer ( jaydeep . Pr ---------")
 print('---------------------------------------------------------------------')
 print()
 print('            ***                     ')
